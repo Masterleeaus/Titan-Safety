@@ -1,6 +1,6 @@
 # Titan Safety — Cleaning Chemical & Surface Safety Reference
 
-**Status:** optional planned product · Suite release 4 · Post-MVP P2 · Cleaning only. No publication of safety content until qualified human review.
+**Status:** optional planned product · Suite release 5 · Post-MVP P2 · Cleaning only. No publication of safety content until qualified human review.
 
 A standalone WordPress reference tool for looking up approved cleaning methods, surface compatibility, manufacturer safety data sheets (SDS), precautions and escalation information. The tool supports informed staff decisions; it does not certify chemical safety, worker competency or compliance.
 
@@ -48,3 +48,26 @@ Work through GitHub issues and the shared Titan Zero project coordination workfl
 - [Skilled](https://github.com/Masterleeaus/Skilled) — approved cleaning knowledge donor
 
 Product site: https://titanzero.io · Connected application: https://titanzero.pro
+
+## Product specification and delivery map
+
+Directory-facing title: Titan Safety — Cleaning Methods & Surface Safety Guide. Proposed tags: cleaning methods, cleaning guide, surface care, cleaning safety, cleaning. Suite release 5 follows Titan Money; planning is authorized, content publication and implementation retain existing qualified-review, demand and owner approval gates.
+
+- S01 source audit: identify exact products/manufacturer/SDS jurisdiction, review and licensing, no unverified chemical or safety advice.
+- S02 foundation: local versioned reference records and roles, no cloud dependency or automatic external fetch; draft/review/published/withdrawn lifecycle.
+- S03 reference: search by material/surface, product, method, task and hazard; display manufacturer SDS reference, revision, review/expiry and known/unknown status; printable cards; never infer compatibility, invent mixtures/dilutions or present missing evidence as safe.
+- S04 governance: approved data-only updates, integrity checking, correction/withdrawal, history, reviewer accountability and review dates; exclude stale/conflicting records from operational guidance.
+- S05 hosted connection: explicitly consented native cited cleaning knowledge Assistant, proposed job method-planning draft only after separate approval, with source citations, uncertainty, SDS/supervisor escalation; no clearance, diagnosis or independent RAG.
+- S06 release: qualified human safety content signoff, rights, accessible reference, privacy, no-network and coexistence testing.
+
+Native references: [approved knowledge #631](https://github.com/Masterleeaus/Titan-Zero/issues/631), [Service DNA #1118](https://github.com/Masterleeaus/Titan-Zero/issues/1118), [Skilled donor](https://github.com/Masterleeaus/Skilled), [suite #1124](https://github.com/Masterleeaus/Titan-Zero/issues/1124). No actual safety content is approved by this planning document.
+
+## Five-plugin acquisition contract — 19 December 2026
+
+The suite is Scheduling & Enquiries Manager → Titan Quotes → Titan Checklists → Titan Money → Titan Safety (proposed sequential release order). Each plugin is independently useful and permanently free locally. Scheduling remains the primary release; any customer can upgrade there to the full native Titan Zero plan without installing siblings. No fifth subscription, local trialware, mandatory account, tracking, remote licence or public API dependency.
+
+Use the existing Scheduling [pairing contract](https://github.com/Masterleeaus/Scheduling-Enquiries-Manager/blob/main/docs/CENTRAL-COMPANY-PAIRING.md) and [signed entitlements](https://github.com/Masterleeaus/Scheduling-Enquiries-Manager/blob/main/docs/AI-SERVICES-ENTITLEMENT-AND-DOWNGRADE.md) as the SDK baseline. Proposed shared `titanzero_site_connection` metadata, separate protected credentials, versioned namespaced bundled SDK, migration from verified legacy pairing without forced re-pair, explicit plugin-specific consent and scopes, one canonical company/site identity, one subscription and company-wide trial/budget ledger. No duplicate cron, sync or record writers; uninstall one plugin without disconnecting siblings. Local standalone functions continue after expiry, outage or disconnect; never silently duplicate an uncertain remote write. Native Titan Zero owns connected business records, AI and financial effects. Existing Assistant A$79 BYOK/A$99 managed and Team A$199 BYOK/A$249 managed; managed provider-cost allowances A$20/A$50 monthly, customer-funded communications. No new workflow pricing authorized.
+
+Trial design: opt-in genuine hosted service, proposed 10 successful usable drafts per approved workflow after funding and review, atomic reservation, bounded retries, actual provider-cost accounting, no quota reset across sites/plugins for same business, human review/export only; no trial send, issue, booking, payment or autonomy. ROI receipts report actual delivered drafts, separately measured/estimated time savings, potential vs accepted vs collected amounts, no invented ROI. Local feature availability never changes. See [suite #1121](https://github.com/Masterleeaus/Titan-Zero/issues/1121), [trials #1120](https://github.com/Masterleeaus/Titan-Zero/issues/1120), [workflow products #1113](https://github.com/Masterleeaus/Titan-Zero/issues/1113), [billing #707](https://github.com/Masterleeaus/Titan-Zero/issues/707) and [admission #1089](https://github.com/Masterleeaus/Titan-Zero/issues/1089).
+
+Track source provenance, test evidence and PRs per issue. Use the Universal Workspace project coordination process (do not publish private URLs). Verify local network-denied, coexistence, uninstall, signed authorization, tenant isolation, privacy, accessibility and WordPress Plugin Check. Sequential submission only after earlier release, owner approval and actual review; no approval implied.
